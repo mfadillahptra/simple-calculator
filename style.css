@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f7f7f7;
+}
+
+.calculator {
+    width: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+.header {
+    background-color: #e60000; /* Merah */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 5px solid #ffffff;
+}
+
+.header .logo {
+    width: 50px;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.header h1 {
+    font-size: 1.2em;
+    margin: 0;
+    font-weight: bold;
+}
+
+.display {
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.display input {
+    width: 100%;
+    border: none;
+    background-color: #f0f0f0;
+    text-align: right;
+    font-size: 3em;
+    padding: 0;
+    color: #333;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+}
+
+button {
+    height: 80px;
+    border: none;
+    font-size: 1.8em;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+button:active {
+    background-color: #e0e0e0;
+}
+
+.button-operator {
+    background-color: #f2f2f2;
+    color: #e60000; /* Merah */
+}
+
+.button-c {
+    background-color: #f2f2f2;
+    color: #e60000; /* Merah */
+}
+
+.button-equal {
+    grid-column: span 2;
+    background-color: #e60000; /* Merah */
+    color: white;
+}
+
+.button-equal:hover {
+    background-color: #c00000;
+}
+
+#plus-button {
+    grid-row: span 2;
+    height: 161px;
+}
+
+#zero-button {
+    grid-column: span 2;
+}
